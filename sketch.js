@@ -54,7 +54,7 @@ function setup() {
   while (plataformas.length < 3) {
     let plataforma = new plataformas.Sprite();
     plataforma.x = plataformas.length * 200;
-    plataforma.y = plataformas.length * 120 + 200;
+    plataforma.y = plataformas.length * height/6 + 200;
     plataforma.addAni('plataforma','assets/plataforma.png');
     plataforma.scale = 0.5;
     plataforma.debug = false;
@@ -213,3 +213,4 @@ function update() {
     monedas.remove();  // También eliminar las monedas
   }
 }
+
